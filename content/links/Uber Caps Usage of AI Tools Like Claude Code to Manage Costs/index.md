@@ -11,7 +11,7 @@ description: "- Uber imposed a $1,500 monthly spending cap per AI coding tool af
 tags: []
 categories: []
 source_url: https://simonwillison.net/2026/Jun/3/uber-caps-usage/#atom-everything
-source_type: karakeep
+source_type: article
 ---
 
 [Uber Caps Usage of AI Tools Like Claude Code to Manage Costs](https://simonwillison.net/2026/Jun/3/uber-caps-usage/#atom-everything)

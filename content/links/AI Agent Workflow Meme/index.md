@@ -10,7 +10,7 @@ description: "- Autonomous AI agents in 2026 carry high operational risk, as unm
 tags: []
 categories: []
 source_url: https://www.youtube.com/shorts/rIkDBrSAl_s
-source_type: karakeep
+source_type: article
 ---
 
 [AI Agent Workflow Meme](https://www.youtube.com/shorts/rIkDBrSAl_s)

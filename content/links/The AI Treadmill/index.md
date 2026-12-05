@@ -12,7 +12,7 @@ The article argues that mistaking AI-driven speed for genuine progress risks rep
 tags: []
 categories: []
 source_url: https://debliu.substack.com/p/the-ai-treadmill
-source_type: karakeep
+source_type: article
 ---
 
 [The AI Treadmill](https://debliu.substack.com/p/the-ai-treadmill)

@@ -7,7 +7,7 @@ description: ""
 tags: []
 categories: []
 source_url: https://www.anthropic.com/news/chris-olah-pope-leo-encyclical
-source_type: karakeep
+source_type: article
 ---
 
 [Anthropic co-founder Chris Olah’s remarks on Pope Leo XIV’s encyclical “Magnifica humanitas”](https://www.anthropic.com/news/chris-olah-pope-leo-encyclical)

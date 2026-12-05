@@ -13,7 +13,7 @@ The author argues that the AI landscape has fundamentally shifted from human-cen
 tags: []
 categories: []
 source_url: https://www.oneusefulthing.org/p/co-existence-and-the-end-of-co-intelligence
-source_type: karakeep
+source_type: article
 ---
 
 [Co-Existence and the End of Co-Intelligence](https://www.oneusefulthing.org/p/co-existence-and-the-end-of-co-intelligence)

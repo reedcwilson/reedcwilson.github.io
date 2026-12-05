@@ -13,7 +13,7 @@ The report argues that AI is transitioning from a tool that assists developers i
 tags: []
 categories: []
 source_url: https://www.anthropic.com/institute/recursive-self-improvement
-source_type: karakeep
+source_type: article
 ---
 
 [When AI builds itself](https://www.anthropic.com/institute/recursive-self-improvement)

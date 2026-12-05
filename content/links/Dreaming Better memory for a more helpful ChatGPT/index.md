@@ -12,7 +12,7 @@ This release transitions ChatGPT from manual note-taking to a background-driven 
 tags: []
 categories: []
 source_url: https://tracking.tldrnewsletter.com/CL0/https:%2F%2Flinks.tldrnewsletter.com%2FpyndCT/1/0100019e97f3a894-93a65479-8035-4ecf-af9b-d538ffb48208-000000/xyIVwxpcjTW2Qt2Jrh9oBYeRLBRFou_RIiEtrN6EPfU=452
-source_type: karakeep
+source_type: article
 ---
 
 [Dreaming: Better memory for a more helpful ChatGPT](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Flinks.tldrnewsletter.com%2FpyndCT/1/0100019e97f3a894-93a65479-8035-4ecf-af9b-d538ffb48208-000000/xyIVwxpcjTW2Qt2Jrh9oBYeRLBRFou_RIiEtrN6EPfU=452)

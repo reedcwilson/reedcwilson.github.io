@@ -12,7 +12,7 @@ The document identifies the specific linguistic and structural \"tells\" that si
 tags: []
 categories: []
 source_url: https://tropes.fyi/tropes-md
-source_type: karakeep
+source_type: article
 ---
 
 [tropes.md - Tropes](https://tropes.fyi/tropes-md)

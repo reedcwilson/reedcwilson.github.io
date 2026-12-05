@@ -13,7 +13,7 @@ The transition to predominantly AI-authored code establishes a new competitive b
 tags: []
 categories: []
 source_url: https://venturebeat.com/technology/anthropic-says-80-of-its-new-production-code-is-now-authored-by-claude-how-your-enterprise-can-keep-up?utm_source=tldrai
-source_type: karakeep
+source_type: article
 ---
 
 [Anthropic says 80% of its new production code is now authored by Claude — how your enterprise can catch up](https://venturebeat.com/technology/anthropic-says-80-of-its-new-production-code-is-now-authored-by-claude-how-your-enterprise-can-keep-up?utm_source=tldrai)
